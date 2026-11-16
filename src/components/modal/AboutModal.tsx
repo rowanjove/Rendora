@@ -42,7 +42,7 @@ export const AboutModal: React.FC<AboutModalProps> = ({
                   Rendora
                 </h2>
                 <span className="text-4xs px-2 py-0.5 rounded-full bg-studio-accent/15 text-studio-accent font-semibold font-mono">
-                  v1.0.0
+                  v1.0.1
                 </span>
               </div>
               <p className="text-xs text-studio-textDim">
@@ -89,7 +89,7 @@ export const AboutModal: React.FC<AboutModalProps> = ({
           {activeTab === 'about' && (
             <div className="space-y-4 text-xs text-studio-text leading-relaxed">
               <div className="p-4 bg-slate-50 dark:bg-[#1a1b1f] border border-studio-border rounded-xl space-y-2">
-                <div className="text-studio-text font-bold text-sm">Rendora v1.0.0</div>
+                <div className="text-studio-text font-bold text-sm">Rendora v1.0.1</div>
                 <div className="text-studio-textMuted">
                   面向专业开发者的工业级桌面端前端可视化 IDE，完全免费开源（MIT License）。
                 </div>
