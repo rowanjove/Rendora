@@ -24,7 +24,7 @@ import {
   Moon,
   Printer,
   ChevronDown,
-  ShieldCheck,
+  Info,
   Settings,
 } from 'lucide-react';
 
@@ -167,7 +167,7 @@ export const HeaderToolbar: React.FC = () => {
         <div
           onClick={() => setAboutModalOpen(true)}
           className="flex items-center pr-2.5 border-r border-studio-border cursor-pointer hover:opacity-85 transition-opacity shrink-0"
-          title="关于 Rendora 与商业授权"
+          title="关于 Rendora"
         >
           <img src="/favicon.png" className="w-6 h-6 rounded-md shadow-xs object-contain" alt="Rendora" />
         </div>
@@ -507,9 +507,9 @@ export const HeaderToolbar: React.FC = () => {
           <button
             onClick={() => setAboutModalOpen(true)}
             className="p-1.5 rounded border border-studio-border bg-studio-surface text-studio-textMuted hover:text-studio-text hover:border-studio-hover transition-colors shrink-0 cursor-pointer"
-            title="关于 Rendora 与商业授权"
+            title="关于 Rendora 与快捷键"
           >
-            <ShieldCheck className="w-3.5 h-3.5 text-blue-500" />
+            <Info className="w-3.5 h-3.5 text-blue-500" />
           </button>
         </div>
       </div>

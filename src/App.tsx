@@ -12,7 +12,7 @@ import { NativeAdapter } from './adapter/nativeAdapter';
 import { SettingsModal } from './components/modal/SettingsModal';
 import { RecentProjectsModal } from './components/modal/RecentProjectsModal';
 import { AiVisualAgentModal } from './components/modal/AiVisualAgentModal';
-import { AboutLicenseModal } from './components/modal/AboutLicenseModal';
+import { AboutModal } from './components/modal/AboutModal';
 import { CrossPageSyncModal } from './components/modal/CrossPageSyncModal';
 import { DropZoneOverlay } from './components/common/DropZoneOverlay';
 
@@ -194,8 +194,8 @@ export const App: React.FC = () => {
       {/* 响应式排版诊断与设计系统预设模态窗 */}
       <AiVisualAgentModal />
 
-      {/* 商业授权与产品关于 */}
-      <AboutLicenseModal />
+      {/* 产品关于与快捷键 */}
+      <AboutModal />
 
       {/* 跨页面组件批量同步模态框 */}
       <CrossPageSyncModal />
