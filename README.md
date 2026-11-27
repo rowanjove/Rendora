@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License" />
 </p>
 
-面向源码的本地优先可视化前端编辑器。支持直接导入标准 HTML/CSS 项目，在保持源码结构与 CSS 层叠规则完整性的前提下，实现画布可视化调整与代码双向实时同步。
+面向源码的桌面端可视化前端编辑器。支持直接导入标准 HTML/CSS 项目，在保持源码结构与 CSS 层叠规则完整性的前提下，实现画布可视化调整与代码双向实时同步。
 
 ---
 
